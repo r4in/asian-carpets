@@ -185,7 +185,7 @@ section[id] { scroll-margin-top: 96px; }
 .hero__bg {
   position: absolute;
   inset: 0;
-  background: url("../img/hero-hilton-corridor.jpg") center 65% / cover no-repeat;
+  background: url("/img/hero-hilton-corridor.jpg") center 65% / cover no-repeat;
 }
 .hero__bg::after {
   content: "";
@@ -557,7 +557,7 @@ section[id] { scroll-margin-top: 96px; }
 .ctaband {
   position: relative;
   color: #fff;
-  background: url("../img/cta-carpet-texture.jpg") center / cover no-repeat;
+  background: url("/img/cta-carpet-texture.jpg") center / cover no-repeat;
 }
 .ctaband::before {
   content: "";
